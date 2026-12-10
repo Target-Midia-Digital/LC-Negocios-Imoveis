@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imóveis à venda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<!-- Pixel do Meta: cole aqui o código base do Pixel do cliente -->
+<!--
+  HOME DO PROJETO (vitrine): lista os imóveis e leva cada um para a sua LP.
+  Tudo vem do JSON abaixo (gerado por scripts/build_home.py). Para pôr ou tirar um imóvel,
+  edite home.json e rode o build de novo. O "link" de cada imóvel pode ser uma pasta
+  (ex.: 149783-apto-barra-do-aririu/) ou um subdomínio (ex.: https://149783.seudominio.com.br).
+-->
+<script id="home-config" type="application/json">
+{
+ "imobiliaria": {
+  "nome": "LC Negócios Imobiliários",
+  "creci": "CRECI 5676J",
+  "cnpj": "34.850.632/0001-66",
+  "endereco": "Rua Lisânto, 250, Sala 01, Jardim das Palmeiras, Palhoça/SC",
+  "whatsapp": "(48) 99633-7060",
+  "logo_url": "https://imagens.tecimob.com.br/media/84d68ef1-bd4c-4740-9a28-97555e5aa632/settings/logos/de8e2cb8-17a4-43ee-ab16-474f2147ee961731430601aWaf.png",
+  "logo_local": "logo-lc.png"
+ },
+ "aviso_legal": "Valores e condições sujeitos a alteração sem aviso prévio. *Elegibilidade ao MCMV sujeita a análise do agente financeiro.",
+ "avaliacoes": {
+  "eyebrow": "Depoimentos",
+  "titulo": "O que falam sobre a LC Negócios",
+  "nota": "5,0",
+  "total": 180,
+  "link": "https://www.google.com/maps/place/LC+Negócios+Imobiliários+%7C+Imobiliária+em+Palhoça/data=!4m2!3m1!1s0x0:0x551a97aa158fe6a5",
+  "coletado_em": "2026-12-09",
+  "itens": [
+   {
+    "nome": "Myrom Nascimento",
+    "data": "nov. 2026",
+    "estrelas": 5,
+    "texto": "Gostaria de deixar meu agradecimento ao Rafael e ao Leonardo, da Imobiliária LC, pelo excelente atendimento durante todo o processo de compra da minha casa.\n\nA negociação foi impecável do início ao fim, conduzida com profissionalismo, transparência, atenção e comprometimento. É muito bom encontrar profissionais que transmitem confiança e tornam um momento tão importante da nossa vida mais tranquilo e especial.\n\nParabéns pelo excelente trabalho! Recomendo de olhos fechados a Imobiliária LC e agradeço ao Rafael e ao Leonardo por toda a dedicação. Muito sucesso a vocês!",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVR6WQasurXfuq49nBXd3GzvM4rfXjL9hFXbmItxLFg2a9zZFo=w120-h120-p-rp-mo-br100",
+    "foto_local": "av-myrom.jpg"
+   },
+   {
+    "nome": "Maria Clara",
+    "data": "nov. 2026",
+    "estrelas": 5,
+    "texto": "Quero deixar meu agradecimento especial à LC Negócios Imobiliários por fazer parte da realização de uma grande conquista: ter a minha casa!\nA condução de todo o processo foi muito tranquila. Eu acreditava que comprar um imóvel seria algo burocrático e complicado, mas o Rafael e o Leonardo tornaram tudo muito simples, claro e seguro. Foram extremamente atenciosos, profissionais e prestativos em todas as etapas.\nFoi tudo perfeito e impecável, do início ao fim.\nMuito obrigada, Rafael e Leonardo, por toda a dedicação, atenção e cuidado. Vocês fizeram toda a diferença nesse momento tão especial! Super recomendo a LC Negócios Imobiliários!",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVvyAa1zyjLrVCsptUcfORfgC2ilEZS_XVDJPHaQw2oEDWrb0BG=w120-h120-p-rp-mo-br100",
+    "foto_local": "av-maria.jpg"
+   },
+   {
+    "nome": "Gislaine Valente dos Santos",
+    "data": "out. 2026",
+    "estrelas": 5,
+    "texto": "Nossa experiência com a imobiliária foi simplesmente maravilhosa! Desde o primeiro contato, com amor a primeira vista pela postagem do apto, até a entrega das chaves, fomos muito bem atendidos e tivemos todo o suporte que precisávamos — e olha que não foram poucas dúvidas!\n\nA Camila foi incrível durante todo o processo: super atenciosa, paciente, transparente e sempre pronta para nos ajudar. E o Léo, que também esteve presente em toda essa jornada, não ficou para trás! Sempre acompanhando, ajudando e fazendo tudo acontecer da melhor forma possível.\n\nNo fim das contas, entre documentos, dúvidas, ansiedade e aquele famoso “será que agora vai?” conseguimos realizar o sonho da nossa casa com muita tranquilidade e segurança.\n\nSomos muito gratos à em especial a Camila e ao Léo por fazerem parte desse momento tão especial das nossas vidas!\n\nFoi uma experiência incrível e, com certeza, recomendamos a LC Negocios Imobiliários de olhos fechados!",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVFx22kxGEsL378YDPPEqvEhdDVd7gmg7vJwPhBdIPwHoFmQWYPow=w120-h120-p-rp-mo-br100",
+    "foto_local": "av-gislaine.jpg"
+   },
+   {
+    "nome": "Leandro Lehmkuhl",
+    "data": "nov. 2026",
+    "estrelas": 5,
+    "texto": "Sempre há oportunidade no mercado imobiliário. É só uma questão de encontrar essa oportunidade no mercado atua.\nEncontrei meu imóvel, com o corretor Arthur, muito delicado, um bom profissional\nAgradeço a oportunidade de adquirir mais uma conquista  em minha vida, especialmente ao corretor Arthur.\nParabéns, sucesso"
+   },
+   {
+    "nome": "Francielly Mainchein",
+    "data": "nov. 2026",
+    "estrelas": 5,
+    "texto": "Fui muito bem atendida pelo corretor João. Excelente profissional! Muito atencioso, prestativo e comprometido em todas as etapas do atendimento. Transmitiu confiança, segurança e demonstrou muito profissionalismo. Recomendo de olhos fechados."
+   }
+  ],
+  "icone_google_url": ""
+ },
+ "home": {
+  "seo_titulo": "LC Negócios Imobiliários | Casas e apartamentos novos em Palhoça e São José/SC",
+  "badge": "Imóveis novos · Palhoça e São José/SC",
+  "headline": "Casas e apartamentos novos, prontos para morar, na Grande Florianópolis",
+  "headline_destaque": "prontos para morar",
+  "subheadline": "Escolha o imóvel, veja todas as fotos e agende a visita com um corretor da LC Negócios. Todos aceitam financiamento.",
+  "titulo_imoveis": "Escolha o seu próximo endereço",
+  "texto_imoveis": "Clique no imóvel para ver todas as fotos, os detalhes e agendar a sua visita.",
+  "numeros": [
+   {
+    "valor": "3",
+    "rotulo": "imóveis disponíveis"
+   },
+   {
+    "valor": "Novos",
+    "rotulo": "prontos para morar"
+   },
+   {
+    "valor": "100%",
+    "rotulo": "escriturados e averbados"
+   },
+   {
+    "valor": "5,0 ★",
+    "rotulo": "nota no Google"
+   },
+   {
+    "valor": "180",
+    "rotulo": "avaliações de clientes"
+   }
+  ],
+  "porque": [
+   {
+    "icone": "banco",
+    "titulo": "Financiamento",
+    "texto": "Todos os imóveis aceitam financiamento bancário. O corretor faz a simulação com você."
+   },
+   {
+    "icone": "doc",
+    "titulo": "Documentação em dia",
+    "texto": "Imóveis escriturados e averbados, para comprar com segurança."
+   },
+   {
+    "icone": "chave",
+    "titulo": "Prontos para morar",
+    "texto": "Imóveis novos: depois da compra, é só mudar."
+   },
+   {
+    "icone": "zap",
+    "titulo": "Atendimento rápido",
+    "texto": "Um corretor responde pelo WhatsApp e marca a visita no melhor horário para você."
+   }
+  ],
+  "final_titulo": "Não encontrou o que procura?",
+  "final_texto": "Conte para um corretor o que você precisa. A LC Negócios tem outros imóveis em Palhoça, São José e região.",
+  "whatsapp_texto": "Olá! Vi os imóveis no site da LC Negócios e quero mais informações.",
+  "imoveis": [
+   {
+    "pasta": "149762-casa-forquilhas",
+    "tipo": "Casa",
+    "titulo": "Casa nova com quintal e 3 vagas",
+    "bairro": "Forquilhas",
+    "cidade": "São José/SC",
+    "preco_rotulo": "Valor",
+    "numeros": [
+     {
+      "valor": "2",
+      "rotulo": "quartos"
+     },
+     {
+      "valor": "185 m²",
+      "rotulo": "terreno"
+     },
+     {
+      "valor": "3",
+      "rotulo": "vagas"
+     }
+    ],
+    "capa": "https://imagens.tecimob.com.br/media/84d68ef1-bd4c-4740-9a28-97555e5aa632/properties/8a69a38d-32ba-4190-a1df-b1cb5ca8916d/images/e2887391-481e-4f33-890c-fa4825a65f5a1795107800GQUb.jpg",
+    "n_fotos": 16,
+    "preco": "R$ 505.000",
+    "link": "149762-casa-forquilhas/"
+   },
+   {
+    "pasta": "149783-apto-barra-do-aririu",
+    "tipo": "Apartamento",
+    "titulo": "Apartamento novo com 3 quartos e sem condomínio",
+    "bairro": "Barra do Aririú",
+    "cidade": "Palhoça/SC",
+    "preco_rotulo": "A partir de",
+    "numeros": [
+     {
+      "valor": "3",
+      "rotulo": "quartos"
+     },
+     {
+      "valor": "70 m²",
+      "rotulo": "privativos"
+     },
+     {
+      "valor": "1",
+      "rotulo": "vaga"
+     }
+    ],
+    "capa": "https://imagens.tecimob.com.br/media/84d68ef1-bd4c-4740-9a28-97555e5aa632/properties/12315ac2-7d4a-48d9-a5f4-da8f8a9ccad5/images/80063be4-e55e-46cc-b41d-267432d40cff1796744304kRiA.jpg",
+    "n_fotos": 21,
+    "preco": "R$ 395.000",
+    "link": "149783-apto-barra-do-aririu/"
+   },
+   {
+    "pasta": "149296-casa-nova-palhoca",
+    "tipo": "Casa",
+    "titulo": "Casa nova com suíte e amplo quintal",
+    "bairro": "Nova Palhoça",
+    "cidade": "Palhoça/SC",
+    "preco_rotulo": "Valor",
+    "numeros": [
+     {
+      "valor": "3",
+      "rotulo": "quartos"
+     },
+     {
+      "valor": "150 m²",
+      "rotulo": "terreno"
+     },
+     {
+      "valor": "2",
+      "rotulo": "vagas"
+     }
+    ],
+    "capa": "https://imagens.tecimob.com.br/media/84d68ef1-bd4c-4740-9a28-97555e5aa632/properties/87c1ce90-b275-420d-b876-9e6cb4bffa1d/images/3194f3c0-4034-4225-9443-6a54227b44ec1794516644W9Pz.jpg",
+    "n_fotos": 17,
+    "preco": "R$ 545.000",
+    "link": "149296-casa-nova-palhoca/"
+   }
+  ]
+ }
+}
+</script>
+<style>
+  :root{--accent:#E08E1D;--accent-dark:#B8700F;--dark:#454744;--darker:#2F312E;--mid:#5C5E5A;--num:#F3A13A;--text:#3C4858;--muted:#6B7380;--gray:#F2F1EE;--line:#E4E2DE}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  section{padding:80px 0}
+  .gray{background:var(--gray)} .white{background:#fff} .dark{background:var(--dark);color:#fff}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .eyebrow.lines{display:flex;align-items:center;justify-content:center;gap:14px}
+  .eyebrow.lines::before,.eyebrow.lines::after{content:"";width:46px;height:1px;background:currentColor;opacity:.6}
+  h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:10px 0 12px;color:var(--dark);text-wrap:balance}
+  .dark h2{color:#fff}
+  .center{text-align:center} .center .lead{margin:0 auto}
+  .lead{color:var(--muted);font-size:17px;max-width:680px}
+  .dark .lead{color:rgba(255,255,255,.78)}
+  .hl{color:var(--accent)}
+  .btn{font-family:inherit;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;padding:16px 26px;border-radius:8px;text-decoration:none;border:2px solid var(--accent);cursor:pointer;transition:background .2s,border-color .2s}
+  .btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+  .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+  .ico{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* abertura */
+  .hero{background:var(--darker);color:#fff;padding:26px 0 56px}
+  .hero .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+  .logo{height:76px;width:auto;margin-bottom:26px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--num);border:1px solid rgba(243,161,58,.5);border-radius:99px;padding:6px 14px;margin-bottom:18px}
+  .hero h1{font-size:clamp(30px,4.2vw,48px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+  .hero p.sub{font-size:18px;color:rgba(255,255,255,.8);margin:18px 0 28px;max-width:540px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .mosaic{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:4/3.1}
+  .mosaic a{position:relative;border-radius:12px;overflow:hidden;display:block}
+  .mosaic a:first-child{grid-row:1/3}
+  .mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .mosaic a:hover img{transform:scale(1.04)}
+  .mosaic span{position:absolute;left:10px;bottom:10px;background:rgba(20,20,20,.72);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:6px}
+
+  /* faixa */
+  .stats{background:var(--mid);color:#fff;padding:26px 0}
+  .stats ul{list-style:none;display:flex;justify-content:center}
+  .stats li{flex:1;max-width:230px;text-align:center;padding:4px 14px;border-left:1px solid rgba(255,255,255,.28)}
+  .stats li:last-child{border-right:1px solid rgba(255,255,255,.28)}
+  .stats b{display:block;font-size:28px;font-weight:800;color:var(--num);line-height:1.15}
+  .stats small{font-size:13px;color:rgba(255,255,255,.9)}
+
+  /* imóveis */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.05),0 14px 30px rgba(0,0,0,.07);display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 4px 10px rgba(0,0,0,.06),0 22px 40px rgba(0,0,0,.12)}
+  .card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ddd}
+  .card .ph img{width:100%;height:100%;object-fit:cover}
+  .card .tag{position:absolute;top:12px;left:12px;background:var(--accent);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+  .card .nf{position:absolute;right:12px;bottom:12px;background:rgba(20,20,20,.72);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:6px;display:flex;gap:5px;align-items:center}
+  .card .nf .ico{width:14px;height:14px}
+  .card .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+  .card .loc{font-size:13px;font-weight:600;color:var(--muted);display:flex;gap:6px;align-items:center}
+  .card .loc .ico{width:15px;height:15px;color:var(--accent)}
+  .card h3{font-size:19px;line-height:1.3;font-weight:800;color:var(--dark);margin:8px 0 14px;text-wrap:balance}
+  .card .feat{list-style:none;display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:16px}
+  .card .feat li{flex:1;text-align:center;padding:10px 4px;border-left:1px solid var(--line)}
+  .card .feat li:first-child{border-left:0}
+  .card .feat b{display:block;font-size:17px;color:var(--dark);line-height:1.2}
+  .card .feat small{font-size:11.5px;color:var(--muted)}
+  .card .pr{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+  .card .pr small{display:block;font-size:12px;color:var(--muted)}
+  .card .pr strong{font-size:24px;font-weight:800;color:var(--dark);letter-spacing:-.01em}
+  .card .go{background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:11px 16px;border-radius:8px;white-space:nowrap;transition:background .2s}
+  .card:hover .go{background:var(--accent-dark)}
+
+  /* por que */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+  .why div{background:#fff;border-top:3px solid var(--accent);border-radius:10px;padding:22px 20px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+  .why .ico{width:26px;height:26px;color:var(--accent);margin-bottom:12px}
+  .why h3{font-size:16px;color:var(--dark);margin-bottom:6px}
+  .why p{font-size:14px;color:var(--muted)}
+
+  /* depoimentos */
+  .stars{color:#FBBC04;letter-spacing:2px}
+  .score{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:6px;font-size:15px;color:var(--muted)}
+  .score b{font-size:22px;color:var(--dark)}
+  .rvs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
+  .rv{position:relative;background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.08);padding:46px 20px 22px;text-align:center;font-family:Roboto,Montserrat,sans-serif}
+  .rv .av{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:60px;height:60px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;font:500 26px Roboto,sans-serif;color:#fff}
+  .rv .nm{font-weight:500;color:#202124;font-size:15px}
+  .rv .dt{font-size:12.5px;color:#70757a;margin-bottom:6px}
+  .rv .stars{font-size:20px}
+  .rv p{font-size:14px;color:#3c4043;margin-top:8px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+
+  /* cta final + rodapé */
+  .final{background:var(--darker);color:#fff;text-align:center}
+  .final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  footer{background:#262825;color:rgba(255,255,255,.66);font-size:13px;padding:34px 0;text-align:center}
+  footer img{height:52px;margin:0 auto 14px}
+  footer p+p{margin-top:4px}
+  footer .legal{font-size:11.5px;opacity:.75;margin-top:12px}
+
+  @media (max-width:960px){
+    .hero .grid{grid-template-columns:1fr;gap:28px}
+    .cards{grid-template-columns:1fr 1fr}
+    .why,.rvs{grid-template-columns:1fr 1fr}
+    .rvs{row-gap:52px}
+  }
+  @media (max-width:640px){
+    section{padding:56px 0}
+    .hero{padding:18px 0 40px;text-align:center}
+    .logo{height:60px;margin:0 auto 20px}
+    .hero p.sub{margin:14px auto 22px;font-size:16px}
+    .hero .ctas{justify-content:center}
+    .hero .ctas .btn{width:100%}
+    .mosaic{aspect-ratio:auto;grid-template-rows:150px 150px;grid-template-columns:1.3fr 1fr}
+    h2{text-align:center} .lead{text-align:center;margin:0 auto}
+    .sec-head{text-align:center}
+    .stats ul{flex-wrap:wrap;row-gap:14px}
+    .stats li{flex:0 0 33.33%;max-width:none;padding:2px 8px}
+    .stats li:nth-child(3){border-right:1px solid rgba(255,255,255,.28)}
+    .stats li:nth-child(4){border-left:1px solid rgba(255,255,255,.28)}
+    .stats b{font-size:22px} .stats small{font-size:12px}
+    .cards{grid-template-columns:1fr;gap:22px;margin-top:28px}
+    .why{grid-template-columns:1fr;gap:12px;margin-top:28px}
+    .why div{display:grid;grid-template-columns:auto 1fr;column-gap:14px;text-align:left;padding:16px}
+    .why .ico{grid-row:1/3;margin:2px 0 0}
+    .rvs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:34px 4px 14px;margin:20px -20px 0;padding-left:20px;padding-right:20px;scrollbar-width:none}
+    .rvs::-webkit-scrollbar{display:none}
+    .rv{flex:0 0 82%;scroll-snap-align:center}
+    .final .ctas .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+(function(){
+  const C = JSON.parse(document.getElementById('home-config').textContent);
+  const I = C.imobiliaria, H = C.home;
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const P = {
+    pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    cam:'<path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/>',
+    doc:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/>',
+    banco:'<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8"/><path d="M3 21h18"/>',
+    chave:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/>',
+    zap:'<path d="M20.5 11.6A8.5 8.5 0 0 1 8 19l-4.5 1.2L4.7 16A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/>',
+    estrela:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'
+  };
+  const ico = n => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${P[n]||''}</svg>`;
+  const wa = 'https://wa.me/55' + I.whatsapp.replace(/\D/g,'') + '?text=' + encodeURIComponent(H.whatsapp_texto || 'Olá! Vi os imóveis no site e quero mais informações.');
+  const im = H.imoveis;
+  const hl = (t, d) => d && t.includes(d) ? esc(t).replace(esc(d), `<span class="hl">${esc(d)}</span>`) : esc(t);
+  document.title = H.seo_titulo;
+
+  const cards = im.map(x => `
+    <a class="card" href="${esc(x.link)}">
+      <div class="ph"><img src="${esc(x.capa)}" alt="${esc(x.titulo)}" loading="lazy"><span class="tag">${esc(x.tipo)}</span><span class="nf">${ico('cam')}${x.n_fotos} fotos</span></div>
+      <div class="bd">
+        <div class="loc">${ico('pin')}${esc(x.bairro)} · ${esc(x.cidade)}</div>
+        <h3>${esc(x.titulo)}</h3>
+        <ul class="feat">${x.numeros.map(n=>`<li><b>${esc(n.valor)}</b><small>${esc(n.rotulo)}</small></li>`).join('')}</ul>
+        <div class="pr"><div><small>${esc(x.preco_rotulo)}</small><strong>${esc(x.preco)}</strong></div><span class="go">Ver imóvel →</span></div>
+      </div>
+    </a>`).join('');
+
+  const A = C.avaliacoes;
+  const cores = ['#7B1FA2','#1E88E5','#43A047','#F4511E','#00897B'];
+  const rvs = A.itens.slice(0,4).map((r,i) => `
+    <div class="rv">${r.foto ? `<img class="av" src="${esc(r.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="av" style="background:${cores[i%5]}">${esc(r.nome[0])}</span>`}
+      <div class="nm">${esc(r.nome)}</div><div class="dt">${esc(r.data)}</div>
+      <div class="stars">${'★'.repeat(r.estrelas)}</div><p>${esc(r.texto)}</p></div>`).join('');
+
+  document.getElementById('app').innerHTML = `
+  <header class="hero"><div class="wrap grid">
+    <div>
+      <img class="logo" src="${esc(I.logo_url)}" alt="${esc(I.nome)}">
+      <div class="badge">${esc(H.badge)}</div>
+      <h1>${hl(H.headline, H.headline_destaque)}</h1>
+      <p class="sub">${esc(H.subheadline)}</p>
+      <div class="ctas"><a class="btn" href="#imoveis">Ver imóveis disponíveis →</a><a class="btn ghost" href="${wa}" target="_blank" rel="noopener">${ico('zap')} Falar no WhatsApp</a></div>
+    </div>
+    <div class="mosaic">${im.slice(0,3).map(x=>`<a href="${esc(x.link)}"><img src="${esc(x.capa)}" alt="${esc(x.titulo)}"><span>${esc(x.tipo)} · ${esc(x.bairro)}</span></a>`).join('')}</div>
+  </div></header>
+
+  <div class="stats"><div class="wrap"><ul>${H.numeros.map(n=>`<li><b>${esc(n.valor)}</b><small>${esc(n.rotulo)}</small></li>`).join('')}</ul></div></div>
+
+  <section class="gray" id="imoveis"><div class="wrap">
+    <div class="sec-head center"><div class="eyebrow lines">Imóveis</div><h2>${esc(H.titulo_imoveis)}</h2><p class="lead">${esc(H.texto_imoveis)}</p></div>
+    <div class="cards">${cards}</div>
+  </div></section>
+
+  <section class="white"><div class="wrap">
+    <div class="sec-head center"><div class="eyebrow lines">Por que a LC</div><h2>Comprar com quem cuida de tudo</h2></div>
+    <div class="why">${H.porque.map(p=>`<div>${ico(p.icone)}<h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p></div>`).join('')}</div>
+  </div></section>
+
+  <section class="gray"><div class="wrap">
+    <div class="sec-head center"><div class="eyebrow lines">${esc(A.eyebrow)}</div><h2>${esc(A.titulo)}</h2>
+    <div class="score"><b>${esc(A.nota)}</b><span class="stars">★★★★★</span><span>${esc(A.total)} avaliações no Google</span></div></div>
+    <div class="rvs">${rvs}</div>
+  </div></section>
+
+  <section class="final"><div class="wrap">
+    <h2>${esc(H.final_titulo)}</h2><p class="lead" style="margin:0 auto">${esc(H.final_texto)}</p>
+    <div class="ctas"><a class="btn" href="${wa}" target="_blank" rel="noopener">${ico('zap')} Falar com um corretor</a><a class="btn ghost" href="#imoveis">Ver os imóveis</a></div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <img src="${esc(I.logo_url)}" alt="${esc(I.nome)}">
+    <p><b>${esc(I.nome)}</b> · ${esc(I.creci)} · CNPJ ${esc(I.cnpj)}</p>
+    <p>${esc(I.endereco)} · WhatsApp ${esc(I.whatsapp)}</p>
+    <p class="legal">${esc(C.aviso_legal)}</p>
+  </div></footer>`;
+})();
+</script>
+</body>
+</html>
