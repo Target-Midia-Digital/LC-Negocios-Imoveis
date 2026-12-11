@@ -75,20 +75,20 @@
  },
  "home": {
   "seo_titulo": "LC Negócios Imobiliários | Casas e apartamentos novos em Palhoça e São José/SC",
-  "badge": "Imóveis novos · Palhoça e São José/SC",
-  "headline": "Casas e apartamentos novos, prontos para morar, em Palhoça e São José",
-  "headline_destaque": "prontos para morar",
-  "subheadline": "Escolha o imóvel, veja todas as fotos e agende a visita com um corretor da LC Negócios. Todos aceitam financiamento.",
-  "titulo_imoveis": "Escolha o seu próximo endereço",
-  "texto_imoveis": "Clique no imóvel para ver todas as fotos, os detalhes e agendar a sua visita.",
+  "badge": "Seleção exclusiva LC · Palhoça e São José/SC",
+  "headline": "Condições exclusivas nos imóveis que separamos para você",
+  "headline_destaque": "Condições exclusivas",
+  "subheadline": "Casas e apartamentos novos, prontos para morar, com valores e condições especiais que a LC Negócios negociou só para esta seleção. Escolha o seu e garanta a condição com um corretor.",
+  "titulo_imoveis": "Imóveis desta seleção",
+  "texto_imoveis": "Cada imóvel tem valor e condição especial para quem vem por esta página. Clique para ver as fotos e agendar a sua visita.",
   "numeros": [
    {
     "valor": "3",
     "rotulo": "imóveis disponíveis"
    },
    {
-    "valor": "Novos",
-    "rotulo": "prontos para morar"
+    "valor": "Exclusivas",
+    "rotulo": "condições desta seleção"
    },
    {
     "valor": "100%",
@@ -122,11 +122,11 @@
    {
     "icone": "zap",
     "titulo": "Atendimento rápido",
-    "texto": "Um corretor responde pelo WhatsApp e marca a visita no melhor horário para você."
+    "texto": "Preencha o formulário do imóvel e um corretor entra em contato para marcar a visita no melhor horário para você."
    }
   ],
-  "final_titulo": "Não encontrou o que procura?",
-  "final_texto": "Conte para um corretor o que você precisa. A LC Negócios tem outros imóveis em Palhoça, São José e região.",
+  "final_titulo": "Escolha o seu e garanta a condição",
+  "final_texto": "As condições desta seleção são especiais. Entre na página do imóvel, preencha o formulário e um corretor da LC Negócios fala com você.",
   "whatsapp_texto": "Olá! Vi os imóveis no site da LC Negócios e quero mais informações.",
   "imoveis": [
    {
@@ -391,7 +391,7 @@
       <div class="badge">${esc(H.badge)}</div>
       <h1>${hl(H.headline, H.headline_destaque)}</h1>
       <p class="sub">${esc(H.subheadline)}</p>
-      <div class="ctas"><a class="btn" href="#imoveis">Ver imóveis disponíveis →</a><a class="btn ghost" href="${wa}" target="_blank" rel="noopener">${ico('zap')} Falar no WhatsApp</a></div>
+      <div class="ctas"><a class="btn" href="#imoveis">Ver imóveis disponíveis →</a></div>
     </div>
     <div class="mosaic">${im.slice(0,3).map(x=>`<a href="${esc(x.link)}"><img src="${esc(x.capa)}" alt="${esc(x.titulo)}"><span>${esc(x.tipo)} · ${esc(x.bairro)}</span></a>`).join('')}</div>
   </div></header>
@@ -416,13 +416,13 @@
 
   <section class="final"><div class="wrap">
     <h2>${esc(H.final_titulo)}</h2><p class="lead" style="margin:0 auto">${esc(H.final_texto)}</p>
-    <div class="ctas"><a class="btn" href="${wa}" target="_blank" rel="noopener">${ico('zap')} Falar com um corretor</a><a class="btn ghost" href="#imoveis">Ver os imóveis</a></div>
+    <div class="ctas"><a class="btn" href="#imoveis">Escolher o meu imóvel →</a></div>
   </div></section>
 
   <footer><div class="wrap">
     <img src="${esc(I.logo_url)}" alt="${esc(I.nome)}">
     <p><b>${esc(I.nome)}</b> · ${esc(I.creci)} · CNPJ ${esc(I.cnpj)}</p>
-    <p>${esc(I.endereco)} · WhatsApp ${esc(I.whatsapp)}</p>
+    <p>${esc(I.endereco)}</p>
     <p class="legal">${esc(C.aviso_legal)}</p>
   </div></footer>`;
 })();
