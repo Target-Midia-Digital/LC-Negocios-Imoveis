@@ -788,7 +788,6 @@
       <div class="eyebrow">${esc(C.formulario.eyebrow)}</div>
       <h2 style="color:#fff">${esc(C.formulario.titulo)}</h2>
       <p class="lead" style="color:rgba(255,255,255,.82)">${esc(C.formulario.texto)}</p>
-      ${I.whatsapp ? `<p class="wa">Prefere ligar? <strong style="color:#fff">${esc(I.whatsapp)}</strong></p>` : ''}
     </div>
     <form id="lead-form" novalidate>
       <div class="fintro"><h3>${esc(C.formulario.contato_titulo || 'Informações de contato')}</h3>${C.formulario.contato_texto ? `<p>${esc(C.formulario.contato_texto)}</p>` : ''}</div>
@@ -899,7 +898,7 @@
     } catch(err) {
       // envio bloqueado (sem internet ou página de prévia): não fingir sucesso
       ok.style.cssText = 'display:block;background:#FDECEA;color:#A50E0E';
-      ok.textContent = 'Não conseguimos enviar agora.' + ((C.imobiliaria||{}).whatsapp ? ' Fale com a gente pelo WhatsApp ' + C.imobiliaria.whatsapp + '.' : ' Tente novamente em instantes.');
+      ok.textContent = 'Não conseguimos enviar agora. Confira os dados e tente novamente em instantes.';
       btn.disabled = false; btn.textContent = C.formulario.botao;
     }
   });
